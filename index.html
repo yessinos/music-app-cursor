@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music App - Discover & Search Music</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 Music App</h1>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for songs, artists, albums...">
+                <button id="searchBtn">Search</button>
+            </div>
+        </header>
+
+        <main>
+            <div id="loading" class="loading hidden">Loading...</div>
+            <div id="error" class="error hidden"></div>
+            
+            <div id="homeView" class="view active">
+                <h2 class="section-title">🎲 Discover Music</h2>
+                <div class="controls">
+                    <button id="refreshBtn" class="refresh-btn">🔄 Refresh</button>
+                    <button id="trendingBtn" class="trending-btn">🔥 Trending</button>
+                </div>
+                <div id="musicGrid" class="music-grid"></div>
+            </div>
+
+            <div id="searchView" class="view">
+                <h2 class="section-title">🔍 Search Results</h2>
+                <div id="genreFilters" class="genre-filters"></div>
+                <div id="searchResults" class="music-grid"></div>
+                <div id="emptyState" class="empty-state hidden">
+                    <p>No results found. Try a different search term.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="mini-player" id="miniPlayer">
+            <div class="player-content">
+                <div class="player-info">
+                    <img id="playerCover" src="" alt="Album Cover" class="player-cover">
+                    <div class="player-details">
+                        <p id="playerTitle" class="player-title">No song selected</p>
+                        <p id="playerArtist" class="player-artist">Select a song to play</p>
+                    </div>
+                </div>
+                <audio id="audioPlayer" controls class="audio-controls"></audio>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
